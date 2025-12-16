@@ -1,0 +1,125 @@
+{
+  "year": 2025,
+  "days": [
+    {
+      "day": 1,
+      "unlockDate": "2025-12-01",
+      "content": "🎄 Kezdődik az advent!"
+    },
+    {
+      "day": 2,
+      "unlockDate": "2025-12-02",
+      "content": "„A karácsony nem egy nap, hanem egy érzés.”"
+    },
+    {
+      "day": 3,
+      "unlockDate": "2025-12-03",
+      "content": "Ma lepj meg valakit egy kedves üzenettel."
+    },
+    {
+      "day": 4,
+      "unlockDate": "2025-12-04",
+      "content": "🍪 Süti time: mézeskalács!"
+    },
+    {
+      "day": 5,
+      "unlockDate": "2025-12-05",
+      "content": "🎶 Wham! – Last Christmas"
+    },
+    {
+      "day": 6,
+      "unlockDate": "2025-12-06",
+      "content": "🎅 Boldog Mikulás!"
+    },
+    {
+      "day": 7,
+      "unlockDate": "2025-12-07",
+      "content": "🎬 Reszkessetek betörők"
+    },
+    {
+      "day": 8,
+      "unlockDate": "2025-12-08",
+      "content": "☕ Forró tea vagy kakaó, chill."
+    },
+    {
+      "day": 9,
+      "unlockDate": "2025-12-09",
+      "content": "🕯️ Gyújts meg egy gyertyát, lassíts."
+    },
+    {
+      "day": 10,
+      "unlockDate": "2025-12-10",
+      "content": "🎁 Gondolj ki egy apró ajándékot valakinek."
+    },
+    {
+      "day": 11,
+      "unlockDate": "2025-12-11",
+      "content": "❄️ Figyeld meg a tél apró szépségeit."
+    },
+    {
+      "day": 12,
+      "unlockDate": "2025-12-12",
+      "content": "🎵 Hallgass meg egy karácsonyi playlistet."
+    },
+    {
+      "day": 13,
+      "unlockDate": "2025-12-13",
+      "content": "📖 Olvass pár oldalt egy jó könyvből."
+    },
+    {
+      "day": 14,
+      "unlockDate": "2025-12-14",
+      "content": "🧦 Készülj: zokni, pulcsi, kuckózás."
+    },
+    {
+      "day": 15,
+      "unlockDate": "2025-12-15",
+      "content": "✨ Félidő! Már nincs sok hátra."
+    },
+    {
+      "day": 16,
+      "unlockDate": "2025-12-16",
+      "content": "🍊 Egyél egy mandarint, igazi karácsonyi klasszikus."
+    },
+    {
+      "day": 17,
+      "unlockDate": "2025-12-17",
+      "content": "🎄 Díszíts fel egy kis részt a lakásban."
+    },
+    {
+      "day": 18,
+      "unlockDate": "2025-12-18",
+      "content": "🕰️ Állj meg egy percre, lélegezz mélyet."
+    },
+    {
+      "day": 19,
+      "unlockDate": "2025-12-19",
+      "content": "🛒 Kezdj el készülni az ünnepekre."
+    },
+    {
+      "day": 20,
+      "unlockDate": "2025-12-20",
+      "content": "🍰 Süti vagy bejgli? (Miért ne mindkettő?)"
+    },
+    {
+      "day": 21,
+      "unlockDate": "2025-12-21",
+      "content": "🕯️ Közeleg a fény ünnepe."
+    },
+    {
+      "day": 22,
+      "unlockDate": "2025-12-22",
+      "content": "🎁 Csomagolj be egy ajándékot."
+    },
+    {
+      "day": 23,
+      "unlockDate": "2025-12-23",
+      "content": "🎄 Holnap karácsony! Hangolódj."
+    },
+    {
+      "day": 24,
+      "unlockDate": "2025-12-24",
+      "content": "🎄 Boldog karácsonyt!"
+    }
+  ]
+}
